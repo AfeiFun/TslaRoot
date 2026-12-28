@@ -156,8 +156,9 @@ fi
 
 ## 许可证与来源
 
-- `usb-root/` 沿用上游 [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) 的许可证，全文见 [usb-root/LICENSE](usb-root/LICENSE)（`MIT + NO CLAUDE License (MITNC-1.0)`）。
-- `tailscale/` 与 `ota-block/` 中的脚本为本仓库整理的车机运行辅助脚本；引用、修改或再分发前请同时阅读 `usb-root/LICENSE` 及各文件注释。
+- 本仓库原创脚本与文档采用 [MIT License](LICENSE)。
+- `usb-root/` 第三方组件沿用上游 [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) 的许可证，全文见 [usb-root/LICENSE](usb-root/LICENSE)（`MIT + NO CLAUDE License (MITNC-1.0)`），不按根目录 MIT 许可证再授权。
+- `tailscale/` 与 `ota-block/` 中的脚本为本仓库整理的车机运行辅助脚本；引用、修改或再分发前请阅读对应目录中的许可证与文件注释。
 - CarPlay、iPhone、AirPlay、MFi 是 Apple Inc. 的商标，Tesla 是 Tesla, Inc. 的商标；本项目与 Apple、Tesla 及上述开源项目均无从属或背书关系。
 
 ## 相关项目

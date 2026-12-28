@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Scope note:
-This MIT License applies to the original AfeiFun code and documentation in
-this repository. The third-party component under `usb-root/` is distributed
-under its own license, `usb-root/LICENSE` (SPDX: LicenseRef-MITNC-1.0), which
-governs that directory. Do not redistribute `usb-root/` as MIT-only code.

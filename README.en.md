@@ -188,4 +188,4 @@ Do not blindly clean while an update is downloading, prompted, or staged; the sc
 ## Related projects
 
 - [AfeiFun/MCU2-CarPlay](https://github.com/AfeiFun/MCU2-CarPlay): native CarPlay and wired screen mirroring for Tesla Intel MCU2.
-- [AfeiFun/allplay-tesla](https://github.com/AfeiFun/allplay-tesla): related research fork.
+- [AfeiFun/MCU2-Hongguo](https://github.com/AfeiFun/MCU2-Hongguo): native Hongguo Drama client for Tesla Intel MCU2.

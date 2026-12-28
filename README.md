@@ -188,4 +188,4 @@ fi
 ## 相关项目
 
 - [AfeiFun/MCU2-CarPlay](https://github.com/AfeiFun/MCU2-CarPlay)：Tesla Intel MCU2 原生 CarPlay 与有线屏幕镜像。
-- [AfeiFun/allplay-tesla](https://github.com/AfeiFun/allplay-tesla)：相关研究 fork。
+- [AfeiFun/MCU2-Hongguo](https://github.com/AfeiFun/MCU2-Hongguo)：Tesla Intel MCU2 原生红果短剧客户端。

@@ -1,0 +1,3 @@
+#!/bin/sh
+RUN=/run/thirdparty/tailscale
+exec "$RUN/bin/tailscale" --socket="$RUN/tailscaled.sock" "$@"

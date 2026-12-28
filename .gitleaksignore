@@ -1,0 +1,2 @@
+# 上游单元测试使用的假 API Key，不是凭证
+usb-root/tests/test_rootssh_ops.py:generic-api-key:543
